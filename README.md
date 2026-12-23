@@ -1,4 +1,4 @@
-# Olá 👋, eu sou Guilherme Colbert
+# Olá 👋, eu sou Guilherme Alves
 
 🚀 **Desenvolvedor de Software | Python e SQL | Back-end e IA**  
 🇧🇷 Brasil | 🔎 Em busca de estágio
